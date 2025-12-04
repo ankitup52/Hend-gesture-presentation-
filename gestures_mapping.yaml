@@ -1,0 +1,8 @@
+gestures:
+  0: "next_slide"
+  1: "previous_slide"
+  2: "start_presentation"
+  3: "end_presentation"
+  4: "volume_up"
+  5: "volume_down"
+  6: "mouse_control"

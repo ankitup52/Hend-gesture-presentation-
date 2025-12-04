@@ -1,0 +1,20 @@
+camera:
+  width: 640
+  height: 480
+  fps: 30
+
+gesture:
+  confidence_threshold: 0.7
+  sequence_length: 30
+  prediction_interval: 10
+
+presentation:
+  slide_change_delay: 1.0
+  volume_step: 0.1
+  mouse_sensitivity: 2.0
+
+model:
+  input_shape: [63, 1]
+  num_classes: 7
+  epochs: 50
+  batch_size: 32
